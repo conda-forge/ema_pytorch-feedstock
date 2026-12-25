@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ema_pytorch
-  version: "0.8.5"
+  version: "0.8.6"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ema_pytorch-${{ version }}.tar.gz
-  sha256: 8fef2a7e9136c5d98359bd11c5e061b2b5f56db7e8e7ea55843f065f6a1c09b9
+  sha256: b40215f60941388c3862391c2d59d8ba235513393a4e4fcd0b7973800274d04e
 
 build:
   number: 0
